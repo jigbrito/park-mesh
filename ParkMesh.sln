@@ -1,0 +1,57 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{00190250-DFF3-461D-982D-91BF5AF07A02}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkMesh.Domain", "src\ParkMesh.Domain\ParkMesh.Domain.csproj", "{A5F7B2F7-6557-483D-BA11-238D9AC47123}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkMesh.DeviceSimulation", "src\ParkMesh.DeviceSimulation\ParkMesh.DeviceSimulation.csproj", "{053055B0-54FF-410E-B470-305842FEE800}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkMesh.FacilityRuntime", "src\ParkMesh.FacilityRuntime\ParkMesh.FacilityRuntime.csproj", "{3EA9A9F0-5A5D-44E7-B702-1C146A238129}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{03D8E66C-F0C4-42AC-ADD7-354B08A97432}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkMesh.Tests", "tests\ParkMesh.Tests\ParkMesh.Tests.csproj", "{294CFE2D-454C-421E-963F-1AD68EB38A71}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ParkMesh.Demo", "src\ParkMesh.Demo\ParkMesh.Demo.csproj", "{423BC441-18EF-421B-B0B0-A7CA00F1061B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A5F7B2F7-6557-483D-BA11-238D9AC47123}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A5F7B2F7-6557-483D-BA11-238D9AC47123}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A5F7B2F7-6557-483D-BA11-238D9AC47123}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A5F7B2F7-6557-483D-BA11-238D9AC47123}.Release|Any CPU.Build.0 = Release|Any CPU
+		{053055B0-54FF-410E-B470-305842FEE800}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{053055B0-54FF-410E-B470-305842FEE800}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{053055B0-54FF-410E-B470-305842FEE800}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{053055B0-54FF-410E-B470-305842FEE800}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3EA9A9F0-5A5D-44E7-B702-1C146A238129}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EA9A9F0-5A5D-44E7-B702-1C146A238129}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EA9A9F0-5A5D-44E7-B702-1C146A238129}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EA9A9F0-5A5D-44E7-B702-1C146A238129}.Release|Any CPU.Build.0 = Release|Any CPU
+		{294CFE2D-454C-421E-963F-1AD68EB38A71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{294CFE2D-454C-421E-963F-1AD68EB38A71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{294CFE2D-454C-421E-963F-1AD68EB38A71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{294CFE2D-454C-421E-963F-1AD68EB38A71}.Release|Any CPU.Build.0 = Release|Any CPU
+		{423BC441-18EF-421B-B0B0-A7CA00F1061B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{423BC441-18EF-421B-B0B0-A7CA00F1061B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{423BC441-18EF-421B-B0B0-A7CA00F1061B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{423BC441-18EF-421B-B0B0-A7CA00F1061B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{A5F7B2F7-6557-483D-BA11-238D9AC47123} = {00190250-DFF3-461D-982D-91BF5AF07A02}
+		{053055B0-54FF-410E-B470-305842FEE800} = {00190250-DFF3-461D-982D-91BF5AF07A02}
+		{3EA9A9F0-5A5D-44E7-B702-1C146A238129} = {00190250-DFF3-461D-982D-91BF5AF07A02}
+		{294CFE2D-454C-421E-963F-1AD68EB38A71} = {03D8E66C-F0C4-42AC-ADD7-354B08A97432}
+		{423BC441-18EF-421B-B0B0-A7CA00F1061B} = {00190250-DFF3-461D-982D-91BF5AF07A02}
+	EndGlobalSection
+EndGlobal
